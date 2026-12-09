@@ -2,7 +2,7 @@
 
 **Created by Kelly McQueston for Command-Line GIS**
 
-<iframe src="Total_InvestorOwnership.html" height="500" width="500" title="Total Investor Ownership"></iframe>
+<iframe src="Total_InvestorOwnership.html" height="1000" width="1000" title="Total Investor Ownership"></iframe>
 
 ![Newark Renter-Occupied Share](RenterOccupiedShare.png)
 
